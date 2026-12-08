@@ -29,9 +29,11 @@ const jsonLd = {
   areaServed: [
     { '@type': 'AdministrativeArea', name: site.region },
     { '@type': 'AdministrativeArea', name: site.regionBroad },
+    ...site.serviceCounties.map((name) => ({ '@type': 'AdministrativeArea', name })),
   ],
   image: ogImage,
   knowsAbout: [
+    'Commercial drone services',
     'Aerial storytelling',
     'Drone photography',
     'Ground footage and photography',
