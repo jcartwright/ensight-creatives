@@ -9,7 +9,11 @@ import { featuredProjects } from '../data/projects';
 import { site } from '../data/site';
 ---
 
-<BaseLayout title={site.descriptor} headerVariant="overlay">
+<BaseLayout
+  title={site.descriptor}
+  description={`Part 107 licensed drone operator for commercial video, imagery, and creative media in ${site.region} and ${site.regionBroad}. Aerial, ground, and 360° capture.`}
+  headerVariant="overlay"
+>
   <Hero />
 
   <section class="border-t border-line bg-cloud">
