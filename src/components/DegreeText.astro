@@ -1,0 +1,21 @@
+---
+interface Props {
+  text: string;
+}
+
+const { text } = Astro.props;
+const parts = text.split(/360-degree|360°|360/g);
+---
+
+{
+  parts.map((part, index) => (
+    <>
+      {index > 0 && (
+        <>
+          360<sup>°</sup>
+        </>
+      )}
+      {part}
+    </>
+  ))
+}

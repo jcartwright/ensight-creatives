@@ -6,7 +6,7 @@ export const site = {
   shortName: 'Ensight',
   tagline: 'Perspective with purpose.',
   descriptor: 'Commercial video, imagery, and creative media',
-  description: `Part 107 licensed studio for commercial video, imagery, and creative media, serving ${region} and ${regionBroad}. Aerial, ground, and 360, with editing, delivery, and branded sites when the work needs to go further.`,
+  description: `Part 107 licensed studio for commercial video, imagery, and creative media, serving ${region} and ${regionBroad}. Aerial, ground, and 360° work, including visual inspections and virtual tours, with editing, delivery, and branded sites when the work needs to go further.`,
   url: 'https://www.ensightcreatives.com',
   region,
   regionBroad,

@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import DegreeText from '../components/DegreeText.astro';
 import Hero from '../components/Hero.astro';
 import ProjectCard from '../components/ProjectCard.astro';
 import { deliveryBeats, deliveryDestinations } from '../data/delivery';
@@ -8,7 +9,7 @@ import { featuredProjects } from '../data/projects';
 import { site } from '../data/site';
 ---
 
-<BaseLayout headerVariant="overlay">
+<BaseLayout title={site.descriptor} headerVariant="overlay">
   <Hero />
 
   <section class="border-t border-line bg-cloud">
@@ -41,15 +42,19 @@ import { site } from '../data/site';
       </h2>
       <p class="mt-4 max-w-2xl text-lg text-ink-soft">
         Video and photography for properties, projects, and the stories around them. From the shoot through editing
-        and delivery, or just the phase you need. Aerial, ground, and 360. If yours doesn’t fit cleanly, still reach
+        and delivery, or just the phase you need. Aerial, ground, and 360<sup>°</sup> capture. If yours doesn’t fit cleanly, still reach
         out.
       </p>
       <ul class="mt-14 grid gap-12 md:grid-cols-3 md:gap-10">
         {
           services.map((service) => (
             <li>
-              <h3 class="font-display text-xl font-semibold text-ink">{service.title}</h3>
-              <p class="mt-3 text-ink-soft">{service.description}</p>
+              <h3 class="font-display text-xl font-semibold text-ink">
+                <DegreeText text={service.title} />
+              </h3>
+              <p class="mt-3 text-ink-soft">
+                <DegreeText text={service.description} />
+              </p>
             </li>
           ))
         }
@@ -76,7 +81,9 @@ import { site } from '../data/site';
               <p class="font-display text-sm font-medium tracking-[0.16em] text-flare/90 uppercase">
                 {String(index + 1).padStart(2, '0')} · {beat.title}
               </p>
-              <p class="mt-3 text-cloud/75">{beat.description}</p>
+              <p class="mt-3 text-cloud/75">
+                <DegreeText text={beat.description} />
+              </p>
             </li>
           ))
         }
@@ -105,7 +112,8 @@ import { site } from '../data/site';
         <p>
           Ensight Creatives is a Part 107 licensed studio for commercial video, imagery, and creative media, serving{' '}
           {site.region} and {site.regionBroad}. We partner with businesses, builders, nonprofits, brands, venues,
-          agents, developers, and landowners on aerial and ground video and photography, including 360.
+          agents, developers, and landowners on aerial and ground video and photography, including 360<sup>°</sup> and
+          virtual tours.
         </p>
         <p>
           Hire us for a single phase of production or the full path to your audience. That can mean raw stills and
@@ -156,7 +164,7 @@ import { site } from '../data/site';
       <div>
         <h2 class="font-display text-3xl font-bold tracking-tight md:text-4xl">Ready to start a project?</h2>
         <p class="mt-3 max-w-xl text-cloud/80">
-          Commercial imaging, a creative film, 360, or a site to carry the work. Send a short note about location,
+          Commercial imaging, a creative film, 360<sup>°</sup>, or a site to carry the work. Send a short note about location,
           timing, and what you need. We’ll reply by email, or by phone or text if you leave a number.
         </p>
       </div>

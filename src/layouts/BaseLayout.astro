@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import { services } from '../data/services';
 import { site } from '../data/site';
 
 interface Props {
@@ -19,27 +20,58 @@ const {
 const pageTitle = title === site.name ? title : `${title} · ${site.name}`;
 const canonical = new URL(Astro.url.pathname, site.url).href;
 const ogImage = new URL('/og-cover.svg', site.url).href;
+const businessId = `${site.url}/#business`;
 
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'ProfessionalService',
+  '@id': businessId,
   name: site.name,
   url: site.url,
   description: site.description,
+  logo: new URL('/apple-touch-icon.png', site.url).href,
+  image: ogImage,
   areaServed: [
     { '@type': 'AdministrativeArea', name: site.region },
     { '@type': 'AdministrativeArea', name: site.regionBroad },
     ...site.serviceCounties.map((name) => ({ '@type': 'AdministrativeArea', name })),
   ],
-  image: ogImage,
+  hasCredential: {
+    '@type': 'EducationalOccupationalCredential',
+    credentialCategory: 'license',
+    name: 'FAA Part 107 Remote Pilot Certificate',
+    url: 'https://www.faa.gov/uas/commercial_operators',
+    recognizedBy: {
+      '@type': 'GovernmentOrganization',
+      name: 'Federal Aviation Administration',
+      url: 'https://www.faa.gov/uas/commercial_operators',
+    },
+  },
+  hasOfferCatalog: {
+    '@type': 'OfferCatalog',
+    name: 'Services',
+    itemListElement: services.map((service) => ({
+      '@type': 'Offer',
+      itemOffered: {
+        '@type': 'Service',
+        name: service.title,
+        description: service.description,
+        provider: { '@id': businessId },
+        areaServed: { '@type': 'AdministrativeArea', name: site.regionBroad },
+      },
+    })),
+  },
   knowsAbout: [
     'Commercial video and imagery',
     'Commercial imaging',
     'Commercial drone services',
     'Aerial photography and videography',
     'Ground photography and video',
-    '360 photography and video',
+    '360° photography and video',
+    'Virtual tours',
+    'Visual inspection of residential roofs',
     'Construction progress documentation',
+    'Aerial mapping',
     'Creative media and promotional video',
     'Custom content websites',
   ],
