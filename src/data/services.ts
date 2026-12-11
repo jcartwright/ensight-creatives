@@ -5,18 +5,18 @@ export type Service = {
 
 export const services: Service[] = [
   {
-    title: 'Brand and events',
+    title: 'Commercial imaging',
     description:
-      'Promo films, venue features, and event coverage from the air and on the ground. Storytelling that shows what a place feels like.',
+      'Video and photography for a property, job site, or facility. Aerial and ground coverage for builders, developers, and property teams: progress sets and stills of the place.',
   },
   {
-    title: 'Real estate and land',
+    title: 'Creative media',
     description:
-      'Homes, commercial sites, and acreage for listings and marketing. Aerial context plus ground video and photography for layout, access, and detail.',
+      'Films and coverage that carry a story. Promo cuts, venue pieces, events, interviews, and social clips for businesses, venues, churches, and nonprofits.',
   },
   {
-    title: 'Construction progress',
+    title: '360 perspectives',
     description:
-      'Repeatable documentation for active jobs: aerial overviews, ground footage, and stills. Useful for owner updates, reports, and keeping everyone aligned.',
+      '360 video and photography, plus moving shots from more than one angle, so you can look around a property, facility, or event.',
   },
 ];

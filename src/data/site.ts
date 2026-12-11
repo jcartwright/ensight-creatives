@@ -4,8 +4,9 @@ const regionBroad = 'North Texas';
 export const site = {
   name: 'Ensight Creatives',
   shortName: 'Ensight',
-  tagline: `Aerial storytelling for ${region}`,
-  description: `Part 107 licensed commercial drone service and creative media studio serving ${region} and ${regionBroad}. Aerial and ground video, photography, and project documentation, with produced films and branded sites when the work needs to go further.`,
+  tagline: 'Perspective with purpose.',
+  descriptor: 'Commercial video, imagery, and creative media',
+  description: `Part 107 licensed studio for commercial video, imagery, and creative media, serving ${region} and ${regionBroad}. Aerial, ground, and 360, with editing, delivery, and branded sites when the work needs to go further.`,
   url: 'https://www.ensightcreatives.com',
   region,
   regionBroad,

@@ -9,7 +9,7 @@ export const deliveryDestinations = [
 export const deliveryBeats = [
   {
     title: 'Capture',
-    description: 'Aerial and ground video and stills with a clear job to do.',
+    description: 'Aerial, ground, and 360-degree video and stills with a clear job to do.',
   },
   {
     title: 'Shape',

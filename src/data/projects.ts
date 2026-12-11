@@ -63,7 +63,7 @@ export const projects: Project[] = [
     title: 'Babcock House Museum',
     slug: 'babcock-house-museum',
     youtubeId: 'yT6QeeBLuXE',
-    blurb: 'Historic house museum and grounds for visitor and community outreach.',
+    blurb: 'An independent look at a historic house museum and its grounds.',
     tags: ['Historic', 'Museum', 'Culture'],
     featured: true,
   },
@@ -79,7 +79,8 @@ export const projects: Project[] = [
     title: 'Eaglepointe Thanksgiving',
     slug: 'eaglepointe-thanksgiving',
     youtubeId: 'BJuu25Urm2E',
-    blurb: 'Community Thanksgiving outreach at Eaglepointe Church in Denton, Texas.',
+    blurb:
+      'Independent ground coverage of a community Thanksgiving gathering at Eaglepointe Church in Denton, Texas.',
     tags: ['Events', 'Community Outreach', 'Denton TX'],
     featured: true,
     linkOut: true,
