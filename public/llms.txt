@@ -18,6 +18,11 @@ The public market is Dallas/Fort Worth and North Texas, including Denton County,
 - [Home](https://ensightcreatives.com/): What the studio does, and selected work.
 - [Portfolio](https://ensightcreatives.com/portfolio/): Selected client work and independent productions.
 - [Contact](https://ensightcreatives.com/contact/): Request information for a project in Dallas/Fort Worth or North Texas.
+- [Privacy](https://ensightcreatives.com/privacy/): Contact form handling, and analytics that run only after a visitor accepts.
+
+## Analytics
+
+Google Analytics 4 runs through Google Tag Manager only after a visitor accepts, and only on the production site. Advertising storage stays off. Visitors can turn analytics off from Privacy preferences in the footer, which reloads the page and clears analytics cookies.
 
 ## Limits
 

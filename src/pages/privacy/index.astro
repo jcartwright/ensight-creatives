@@ -1,0 +1,64 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { site } from '../../data/site';
+---
+
+<BaseLayout
+  title="Privacy"
+  description={`How ${site.name} handles the contact form, analytics cookies, and other services on this website.`}
+>
+  <section class="atmosphere">
+    <div class="mx-auto max-w-3xl px-5 py-16 md:px-8 md:py-24">
+      <p class="text-sm font-medium tracking-[0.14em] text-skyline uppercase">Privacy</p>
+      <h1 class="font-display mt-3 text-4xl font-bold tracking-tight text-ink md:text-5xl">Privacy</h1>
+      <div class="mt-8 space-y-8 text-lg text-ink-soft">
+        <p>
+          This page describes what this website does with information. It is not a claim that every privacy law has been
+          reviewed for your situation.
+        </p>
+
+        <div>
+          <h2 class="font-display text-2xl font-semibold text-ink">Contact form</h2>
+          <p class="mt-3">
+            The request form sends your name, email, project type, and message to us through Formspree. Company and phone
+            are optional. We use that information to reply to the inquiry. The form does not put those details into
+            analytics.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="font-display text-2xl font-semibold text-ink">Analytics</h2>
+          <p class="mt-3">
+            If you choose Accept, the site loads Google Tag Manager, which runs Google Analytics 4. The purpose is to
+            see which pages are visited. Advertising storage, ad personalization, and user-provided data stay off.
+          </p>
+          <p class="mt-3">
+            If you choose Decline, Tag Manager is not loaded and analytics cookies are not set. Your choice is saved in
+            this browser. You can change it anytime from Privacy preferences in the footer. Turning analytics off after
+            it was on reloads the page, stops later collection, and clears the analytics cookies this site can remove,
+            including cookies whose names start with <span class="text-ink">_ga</span>.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="font-display text-2xl font-semibold text-ink">Other services on these pages</h2>
+          <ul class="mt-3 list-disc space-y-2 pl-5">
+            <li>The site is hosted on GitHub Pages.</li>
+            <li>Type is loaded from Google Fonts, which receives the address of your browser when the page loads.</li>
+            <li>
+              Portfolio stills may load from YouTube. Pressing play loads the video from YouTube. One film opens on
+              YouTube in a new tab instead.
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="font-display text-2xl font-semibold text-ink">Questions</h2>
+          <p class="mt-3">
+            Use the <a href="/contact/" class="underline decoration-line underline-offset-2 hover:text-horizon">request form</a> if you want to ask about this page or about an inquiry you already sent.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

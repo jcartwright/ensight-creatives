@@ -156,6 +156,7 @@ const configured = Boolean(formId);
 
           status.textContent = 'Sending…';
           submit.disabled = true;
+          form.dataset.leadQueued = '';
 
           try {
             const data = new FormData(form);
@@ -169,6 +170,14 @@ const configured = Boolean(formId);
               form.reset();
               syncPhoneValidity();
               status.textContent = 'Thanks. Your request was sent. We will be in touch soon.';
+              if (
+                form.dataset.leadQueued !== 'true' &&
+                window.ensightConsent &&
+                typeof window.ensightConsent.recordLead === 'function'
+              ) {
+                form.dataset.leadQueued = 'true';
+                window.ensightConsent.recordLead();
+              }
             } else {
               status.textContent = 'Something went wrong. Please try again in a moment.';
             }
