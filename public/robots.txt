@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.ensightcreatives.com/sitemap-index.xml
+Sitemap: https://ensightcreatives.com/sitemap.xml

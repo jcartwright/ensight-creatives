@@ -5,7 +5,7 @@ import tailwindcss from '@tailwindcss/vite';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://www.ensightcreatives.com',
+  site: 'https://ensightcreatives.com',
   output: 'static',
   integrations: [sitemap()],
   vite: {

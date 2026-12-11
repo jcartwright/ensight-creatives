@@ -15,9 +15,9 @@ The public market is Dallas/Fort Worth and North Texas, including Denton County,
 
 ## Pages
 
-- [Home](https://www.ensightcreatives.com/): What the studio does, and selected work.
-- [Portfolio](https://www.ensightcreatives.com/portfolio/): Selected client work and independent productions.
-- [Contact](https://www.ensightcreatives.com/contact/): Request information for a project in Dallas/Fort Worth or North Texas.
+- [Home](https://ensightcreatives.com/): What the studio does, and selected work.
+- [Portfolio](https://ensightcreatives.com/portfolio/): Selected client work and independent productions.
+- [Contact](https://ensightcreatives.com/contact/): Request information for a project in Dallas/Fort Worth or North Texas.
 
 ## Limits
 
